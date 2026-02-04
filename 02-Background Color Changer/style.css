@@ -1,0 +1,29 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+#parent{
+    height: 100vh;
+    display: flex;
+    margin-right: 200px;
+    margin-left: 200px;
+    align-items: center;
+    justify-content:space-around;
+}
+
+h1{
+    color: rgb(148, 158, 71);
+    text-align: center;
+    margin-top: 80px;
+}
+
+button{
+    color: white;
+    border: none; 
+    padding: 15px 30px; 
+    border-radius: 8px; 
+    font-size: 16px; 
+    cursor: pointer; 
+}
